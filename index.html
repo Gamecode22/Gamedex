@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Portfolio test version</title>
+<meta name="description" content="Test version of a portfolio website.">
+<link rel="icon" href="assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="#home" aria-label="Home">MM</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a class="btn small" href="assets/resume.pdf" download="Magbanua_Resume.pdf">Download resume</a></nav>
+<button id="theme" aria-label="Switch to dark mode">◐</button>
+</div></header>
+<main>
+<section id="home" class="hero"><div class="wrap">
+<div class="intro"><h1>Mark Jayson S. Magbanua</h1><p class="role">Professional title</p>
+<p>A short professional introduction goes here.</p>
+<div class="actions"><a class="btn " href="assets/resume.pdf" download="Magbanua_Resume.pdf">Download resume</a><a class="btn line" href="#contact">Contact me</a><a class="btn line" href="#projects">View portfolio</a></div></div>
+<img src="assets/profile.jpg" alt="Portrait of Mark Jayson S. Magbanua" width="300" height="300">
+</div></section>
+<section id="about"><div class="wrap"><h2>About me</h2><p>Professional summary goes here.</p></div></section>
+<section id="experience"><div class="wrap"><h2>Work experience</h2><ol class="timeline"><li class="reveal"><p class="date">Year to year</p><h3>Job title</h3><p class="place">Organization</p><ul><li>Sample responsibility</li></ul></li></ol></div></section>
+<section id="education"><div class="wrap"><h2>Education</h2><article class="card reveal"><h3>BS Business Administration</h3><p>Palawan State University (2002 to 2007)</p></article></div></section>
+<section id="skills"><div class="wrap"><h2>Skills and expertise</h2><div class="grid"><article class="card reveal"><h3>General skills</h3><ul><li>Leadership and teamwork</li><li>Report writing</li><li>Inventory control</li></ul></article></div><p><strong>Languages:</strong> English and Filipino (Tagalog).</p></div></section>
+<section id="projects"><div class="wrap"><h2>Achievements</h2><p>Select a card for details.</p><div class="grid"><details class="card reveal"><summary>Sample achievement</summary><p>Details go here.</p></details><details class="card reveal"><summary>Sample achievement</summary><p>Details go here.</p></details></div></div></section>
+<section id="training"><div class="wrap"><h2>Training and seminars</h2><div class="grid"><article class="card reveal"><h3>Sample item</h3><p>Placeholder text for layout testing.</p></article></div></div></section>
+<section id="contact"><div class="wrap"><h2>Contact</h2><address>test@example.com<br>Philippines</address><p>References available upon request.</p><form id="form" novalidate><label>Name<input name="name" autocomplete="name"><small></small></label><label>Email<input name="email" type="email" autocomplete="email"><small></small></label><label>Message<textarea name="message" rows="5"></textarea><small></small></label><button class="btn">Open in email app</button><p class="note">This form has no server. It drafts an email for you to send; direct delivery needs a backend or email service.</p><p id="status" role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><p><strong>Mark Jayson S. Magbanua</strong><br>Professional title</p><nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav><p>© <span id="year">2026</span> Mark Jayson S. Magbanua</p></div></footer>
+<button id="top" aria-label="Back to top" hidden>↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>
